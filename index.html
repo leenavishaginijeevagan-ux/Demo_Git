@@ -1,0 +1,620 @@
+Z<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leena Vishagini – Personal Portfolio</title>
+    <meta
+      name="description"
+      content="Personal portfolio website for Leena Vishagini, B.Tech Artificial Intelligence and Data Science student at Agni College of Technology, Chennai."
+    />
+    <meta property="og:title" content="Leena Vishagini | Portfolio" />
+    <meta
+      property="og:description"
+      content="Personal portfolio website for Leena Vishagini, B.Tech Artificial Intelligence and Data Science student at Agni College of Technology, Chennai."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/css/style.css" />
+  </head>
+  <body>
+    <!-- Top Navigation Bar (3-Zone Contract) -->
+    <header class="site-header sticky-top">
+      <nav class="navbar navbar-expand-lg" aria-label="Primary navigation">
+        <div class="container portfolio-container header-inner">
+          <a class="navbar-brand brand-wordmark text-nowrap shrink-0" href="#home" aria-label="Leena Vishagini | Portfolio">
+            <img src="/favicon.svg" alt="" class="brand-logo" width="44" height="44" />
+            <span>Leena Vishagini <span class="brand-divider">|</span> Portfolio</span>
+          </a>
+
+          <button
+            class="navbar-toggler nav-toggle-btn d-lg-none"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#primaryNavCollapse"
+            aria-controls="primaryNavCollapse"
+            aria-expanded="false"
+            aria-label="Toggle navigation menu"
+          >
+            <i class="bi bi-list" aria-hidden="true"></i>
+          </button>
+
+          <div class="collapse navbar-collapse" id="primaryNavCollapse">
+            <ul class="navbar-nav mx-lg-auto nav-links-group">
+              <li class="nav-item">
+                <a class="nav-link nav-text-link text-nowrap" href="#skills">Skills</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-text-link text-nowrap" href="#certifications">Certifications</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-text-link text-nowrap" href="#achievements">Achievements</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-text-link text-nowrap" href="#projects">Projects</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-text-link text-nowrap" href="#experience">Experience</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-text-link text-nowrap" href="#contact">Contact</a>
+              </li>
+            </ul>
+
+            <div class="header-cta-wrap mt-3 mt-lg-0">
+              <a
+                href="https://www.linkedin.com/in/leena-vishagini-537a39327/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-royal-primary text-nowrap"
+              >
+                <i class="bi bi-linkedin me-2" aria-hidden="true"></i>LinkedIn
+              </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Manage Mode Banner (Shown only when Edit/Upload Mode is active) -->
+    <div id="manageToolbar" class="manage-toolbar d-none" role="region" aria-label="Portfolio editing toolbar">
+      <div class="container portfolio-container d-flex flex-wrap align-items-center justify-content-between gap-3">
+        <div class="d-flex align-items-center gap-2">
+          <i class="bi bi-pencil-square manage-toolbar-icon" aria-hidden="true"></i>
+          <span class="manage-toolbar-text">
+            Portfolio Edit Mode &mdash; Add, preview, replace, or remove skills, certificates, achievements, projects, and timeline items. Changes save automatically in your browser.
+          </span>
+        </div>
+        <div class="d-flex align-items-center gap-2 flex-shrink-0">
+          <button type="button" id="resetPortfolioBtn" class="btn btn-manage-secondary btn-sm text-nowrap">
+            <i class="bi bi-arrow-counterclockwise me-1" aria-hidden="true"></i>Restore Defaults
+          </button>
+          <button type="button" id="exitEditModeBtn" class="btn btn-royal-primary btn-sm text-nowrap">
+            Done Editing
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <!-- 1. Hero Section -->
+      <section id="home" class="hero-section">
+        <div class="container portfolio-container">
+          <div class="row g-5 align-items-stretch hero-split-row">
+            <div class="col-lg-7 d-flex flex-column justify-content-center">
+              <p class="hero-kicker mb-3">
+                B.Tech Artificial Intelligence &amp; Data Science &middot; Agni College of Technology, Chennai
+              </p>
+              <h1 class="hero-headline mb-4" id="heroHeadline">
+                Building practical AI, data analytics, and software solutions with clarity and purpose.
+              </h1>
+              <p class="hero-lead mb-4" id="heroIntro">
+                B.Tech Artificial Intelligence and Data Science student at Agni College of Technology, Chennai.
+                Focused on developing dependable software, accessible interfaces, and data-driven workflows through
+                real projects, internships, and continuous technical learning.
+              </p>
+
+              <div class="d-flex flex-wrap align-items-center gap-3 pt-1">
+                <a
+                  href="https://www.linkedin.com/in/leena-vishagini-537a39327/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-royal-primary btn-lg-custom text-nowrap"
+                >
+                  <i class="bi bi-linkedin me-2" aria-hidden="true"></i>Connect on LinkedIn
+                </a>
+                <a href="#certifications" class="btn btn-navy-outline btn-lg-custom text-nowrap">
+                  View Certifications <i class="bi bi-arrow-down-right ms-2" aria-hidden="true"></i>
+                </a>
+                <button
+                  type="button"
+                  id="toggleEditModeBtn"
+                  class="btn btn-subtle-manage btn-lg-custom text-nowrap"
+                  aria-pressed="false"
+                >
+                  <i class="bi bi-sliders2 me-2" aria-hidden="true"></i>Edit &amp; Upload Content
+                </button>
+              </div>
+            </div>
+
+            <div class="col-lg-5">
+              <div class="hero-portrait-frame h-100">
+                <div class="portrait-media-box">
+                  <img
+                    id="heroProfileImg"
+                    src="/assets/aistudio/image_59550f5d.png"
+                    alt="Portrait of Leena Vishagini, B.Tech AI and Data Science student"
+                    class="portrait-img"
+                    referrerpolicy="no-referrer"
+                    data-fallback-target="portrait-fallback"
+                  />
+                  <div id="portrait-fallback" class="media-fallback d-none" aria-hidden="true">
+                    <i class="bi bi-person-badge media-fallback-icon"></i>
+                    <span class="media-fallback-title">Leena Vishagini</span>
+                  </div>
+                </div>
+                <div class="portrait-caption d-flex align-items-center justify-content-between gap-2">
+                  <div class="d-flex flex-wrap align-items-center gap-2">
+                    <span class="caption-name">Leena Vishagini J</span>
+                    <span class="caption-sep" aria-hidden="true">&middot;</span>
+                    <span class="caption-role">AI &amp; Data Science Student</span>
+                  </div>
+                  <button
+                    type="button"
+                    id="editProfilePhotoBtn"
+                    class="btn btn-card-action edit-only-control text-nowrap"
+                    title="Replace profile photo"
+                  >
+                    <i class="bi bi-camera me-1" aria-hidden="true"></i>Replace Photo
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Full-Width Academic Summary Strip -->
+          <div class="hero-summary-strip mt-5">
+            <div class="row g-4">
+              <div class="col-6 col-lg-3">
+                <div class="summary-cell">
+                  <span class="summary-label">Degree Program</span>
+                  <span class="summary-value">B.Tech AI &amp; Data Science</span>
+                </div>
+              </div>
+              <div class="col-6 col-lg-3">
+                <div class="summary-cell">
+                  <span class="summary-label">Institution</span>
+                  <span class="summary-value">Agni College of Technology</span>
+                </div>
+              </div>
+              <div class="col-6 col-lg-3">
+                <div class="summary-cell">
+                  <span class="summary-label">Location</span>
+                  <span class="summary-value">Chennai, Tamil Nadu</span>
+                </div>
+              </div>
+              <div class="col-6 col-lg-3">
+                <div class="summary-cell">
+                  <span class="summary-label">Verified Portfolio</span>
+                  <span class="summary-value" id="summaryCounters">8 Certifications &middot; 4 Achievements</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. About Me Section -->
+      <section id="about" class="section-band section-lavender-tint">
+        <div class="container portfolio-container">
+          <div class="row g-5 align-items-start">
+            <div class="col-lg-4 reveal-on-scroll">
+              <p class="section-kicker">01. About Me</p>
+              <h2 class="section-heading">Academic foundation &amp; career direction</h2>
+            </div>
+
+            <div class="col-lg-8 reveal-on-scroll">
+              <p class="about-lead mb-4">
+                As a B.Tech Artificial Intelligence and Data Science student at Agni College of Technology, Chennai,
+                I pair core programming and database fundamentals with practical industry simulations, internships, and
+                real-world innovation challenges.
+              </p>
+              <p class="body-prose mb-5">
+                From building a Multilingual Voice Guided Kiosk pitched live at Bharat Mandapam in New Delhi to
+                developing the Smart Crop Yield Predictor system during my AI &amp; Data Science internship at TVK
+                Technologies, I enjoy translating technical ideas into usable solutions.
+              </p>
+
+              <div class="row g-4 about-pillars-grid">
+                <div class="col-md-6">
+                  <div class="pillar-block">
+                    <h3 class="pillar-title">
+                      <i class="bi bi-cpu pillar-icon" aria-hidden="true"></i>
+                      Core Technical Interests
+                    </h3>
+                    <p class="pillar-copy">
+                      Artificial Intelligence, Data Science, Machine Learning, database design, accessible software
+                      interfaces, and structured problem solving.
+                    </p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="pillar-block">
+                    <h3 class="pillar-title">
+                      <i class="bi bi-compass pillar-icon" aria-hidden="true"></i>
+                      Career Objective
+                    </h3>
+                    <p class="pillar-copy">
+                      To contribute to software engineering, AI, or data analytics teams where strong technical
+                      fundamentals, disciplined documentation, and continuous learning drive real value.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Technical Skills Section -->
+      <section id="skills" class="section-band">
+        <div class="container portfolio-container">
+          <div class="d-flex flex-column flex-lg-row align-items-lg-end justify-content-between gap-4 mb-5 reveal-on-scroll">
+            <div>
+              <p class="section-kicker">02. Technical Skills</p>
+              <h2 class="section-heading mb-2">Categorized competencies &amp; core interests</h2>
+              <p class="section-subcopy mb-0">
+                Presented accurately across programming, web development, databases, and AI &amp; data science focus areas.
+              </p>
+            </div>
+
+            <div class="d-flex flex-wrap align-items-center gap-3">
+              <div class="skill-filter-bar" role="tablist" aria-label="Filter technical skills by category">
+                <button
+                  type="button"
+                  class="skill-filter-btn active text-nowrap"
+                  data-skill-filter="all"
+                  role="tab"
+                  aria-selected="true"
+                >
+                  All
+                </button>
+                <button
+                  type="button"
+                  class="skill-filter-btn text-nowrap"
+                  data-skill-filter="programming"
+                  role="tab"
+                  aria-selected="false"
+                >
+                  Programming
+                </button>
+                <button
+                  type="button"
+                  class="skill-filter-btn text-nowrap"
+                  data-skill-filter="web"
+                  role="tab"
+                  aria-selected="false"
+                >
+                  Web Development
+                </button>
+                <button
+                  type="button"
+                  class="skill-filter-btn text-nowrap"
+                  data-skill-filter="database"
+                  role="tab"
+                  aria-selected="false"
+                >
+                  Database
+                </button>
+                <button
+                  type="button"
+                  class="skill-filter-btn text-nowrap"
+                  data-skill-filter="interests"
+                  role="tab"
+                  aria-selected="false"
+                >
+                  Core Interests
+                </button>
+              </div>
+
+              <button
+                type="button"
+                class="btn btn-royal-primary text-nowrap"
+                data-add-type="skill"
+              >
+                <i class="bi bi-plus-lg me-1" aria-hidden="true"></i>Add Skill
+              </button>
+            </div>
+          </div>
+
+          <div class="row g-4" id="skillsGrid"></div>
+        </div>
+      </section>
+
+      <!-- 4. Certifications Gallery Section -->
+      <section id="certifications" class="section-band section-lavender-tint">
+        <div class="container portfolio-container">
+          <div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between gap-4 mb-5 reveal-on-scroll">
+            <div>
+              <p class="section-kicker">03. Certifications</p>
+              <h2 class="section-heading mb-2">Verified credentials &amp; training gallery</h2>
+              <p class="section-subcopy mb-0">
+                Original completion certificates displayed at full readability. Click any certificate to inspect full-size.
+              </p>
+            </div>
+            <button
+              type="button"
+              class="btn btn-royal-primary text-nowrap align-self-start align-self-md-auto"
+              data-add-type="certification"
+            >
+              <i class="bi bi-upload me-2" aria-hidden="true"></i>Upload Certificate
+            </button>
+          </div>
+
+          <div class="row g-4" id="certificationsGrid"></div>
+        </div>
+      </section>
+
+      <!-- 5. Achievements Gallery Section -->
+      <section id="achievements" class="section-band">
+        <div class="container portfolio-container">
+          <div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between gap-4 mb-5 reveal-on-scroll">
+            <div>
+              <p class="section-kicker">04. Achievements</p>
+              <h2 class="section-heading mb-2">Hackathons, pitching milestones &amp; awards</h2>
+              <p class="section-subcopy mb-0">
+                Original recognition certificates, pitching selections, and hackathon honors. Click any card to view full-size.
+              </p>
+            </div>
+            <button
+              type="button"
+              class="btn btn-royal-primary text-nowrap align-self-start align-self-md-auto"
+              data-add-type="achievement"
+            >
+              <i class="bi bi-upload me-2" aria-hidden="true"></i>Add Achievement
+            </button>
+          </div>
+
+          <div class="row g-4" id="achievementsGrid"></div>
+        </div>
+      </section>
+
+      <!-- 6. Projects Section -->
+      <section id="projects" class="section-band section-lavender-tint">
+        <div class="container portfolio-container">
+          <div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between gap-4 mb-5 reveal-on-scroll">
+            <div>
+              <p class="section-kicker">05. Projects</p>
+              <h2 class="section-heading mb-2">Applied builds &amp; engineering work</h2>
+              <p class="section-subcopy mb-0">
+                Academic, startup-pitched, and internship projects with technologies used, descriptions, and optional screenshots or repository links.
+              </p>
+            </div>
+            <button
+              type="button"
+              class="btn btn-royal-primary text-nowrap align-self-start align-self-md-auto"
+              data-add-type="project"
+            >
+              <i class="bi bi-plus-lg me-2" aria-hidden="true"></i>Add Project
+            </button>
+          </div>
+
+          <div class="row g-4" id="projectsGrid"></div>
+        </div>
+      </section>
+
+      <!-- 7. Internship & Experience Timeline Section -->
+      <section id="experience" class="section-band">
+        <div class="container portfolio-container">
+          <div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between gap-4 mb-5 reveal-on-scroll">
+            <div>
+              <p class="section-kicker">06. Internship &amp; Experience</p>
+              <h2 class="section-heading mb-2">Professional timeline &amp; verified letters</h2>
+              <p class="section-subcopy mb-0">
+                Chronological journey across software engineering, AI &amp; data science internships, simulations, and industry operations.
+              </p>
+            </div>
+            <button
+              type="button"
+              class="btn btn-royal-primary text-nowrap align-self-start align-self-md-auto"
+              data-add-type="experience"
+            >
+              <i class="bi bi-plus-lg me-2" aria-hidden="true"></i>Add Experience
+            </button>
+          </div>
+
+          <div class="timeline-wrapper" id="experienceTimeline"></div>
+        </div>
+      </section>
+
+      <!-- 8. Contact Section -->
+      <section id="contact" class="contact-navy-section">
+        <div class="container portfolio-container">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-7">
+              <p class="contact-kicker">07. Contact</p>
+              <h2 class="contact-heading mb-3">Let&rsquo;s connect for internships, roles &amp; collaborations</h2>
+              <p class="contact-copy mb-4">
+                Open to software engineering, AI, and data analytics opportunities. Reach out directly via LinkedIn or email.
+              </p>
+
+              <div class="d-flex flex-wrap align-items-center gap-3">
+                <a
+                  href="https://www.linkedin.com/in/leena-vishagini-537a39327/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-royal-primary btn-lg-custom text-nowrap"
+                >
+                  <i class="bi bi-linkedin me-2" aria-hidden="true"></i>View LinkedIn Profile
+                </a>
+                <a
+                  href="mailto:leenavishaginijeevagan@gmail.com"
+                  class="btn btn-light-outline btn-lg-custom text-nowrap"
+                >
+                  <i class="bi bi-envelope me-2" aria-hidden="true"></i>Send Email
+                </a>
+              </div>
+            </div>
+
+            <div class="col-lg-5">
+              <div class="contact-details-panel">
+                <div class="contact-item">
+                  <span class="contact-item-label">Email Address</span>
+                  <div class="d-flex align-items-center justify-content-between gap-2 flex-wrap">
+                    <a href="mailto:leenavishaginijeevagan@gmail.com" class="contact-item-link">
+                      leenavishaginijeevagan@gmail.com
+                    </a>
+                    <button
+                      type="button"
+                      id="copyEmailBtn"
+                      class="btn btn-copy-email text-nowrap"
+                      data-email="leenavishaginijeevagan@gmail.com"
+                    >
+                      <i class="bi bi-clipboard me-1" aria-hidden="true"></i>
+                      <span id="copyEmailLabel">Copy</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <span class="contact-item-label">LinkedIn</span>
+                  <a
+                    href="https://www.linkedin.com/in/leena-vishagini-537a39327/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-item-link d-inline-flex align-items-center gap-2"
+                  >
+                    <span>linkedin.com/in/leena-vishagini-537a39327</span>
+                    <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                  </a>
+                </div>
+
+                <div class="contact-item border-bottom-0 pb-0 mb-0">
+                  <span class="contact-item-label">Academic Base</span>
+                  <p class="contact-item-text mb-0">
+                    Agni College of Technology &middot; Chennai, Tamil Nadu
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container portfolio-container d-flex flex-column flex-sm-row align-items-center justify-content-between gap-3">
+        <p class="footer-copy mb-0">&copy; <span id="currentYear">2026</span> Leena Vishagini. All rights reserved.</p>
+        <div class="d-flex align-items-center gap-4">
+          <a
+            href="https://www.linkedin.com/in/leena-vishagini-537a39327/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-link text-nowrap"
+          >
+            LinkedIn
+          </a>
+          <a href="mailto:leenavishaginijeevagan@gmail.com" class="footer-link text-nowrap">Email</a>
+          <a href="#home" class="footer-link text-nowrap">
+            Back to top <i class="bi bi-arrow-up ms-1" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Full-Size Lightbox Modal for Certificates, Achievements, Experience Letters & Project Media -->
+    <div
+      class="modal fade"
+      id="mediaLightboxModal"
+      tabindex="-1"
+      aria-labelledby="lightboxTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content project-modal-content">
+          <div class="modal-header project-modal-header">
+            <div>
+              <p id="lightboxMeta" class="project-meta mb-1"></p>
+              <h2 class="modal-title project-modal-title" id="lightboxTitle"></h2>
+            </div>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close full-size preview"
+            ></button>
+          </div>
+          <div class="modal-body project-modal-body">
+            <div id="lightboxMediaContainer" class="lightbox-media-stage mb-3"></div>
+            <p id="lightboxSubtitle" class="fw-semibold text-navy mb-1"></p>
+            <p id="lightboxDescription" class="body-prose mb-0"></p>
+          </div>
+          <div class="modal-footer project-modal-footer justify-content-between">
+            <a
+              id="lightboxDownloadLink"
+              href="#"
+              download
+              class="btn btn-navy-outline text-nowrap d-none"
+            >
+              <i class="bi bi-download me-2" aria-hidden="true"></i>Download Original File
+            </a>
+            <button type="button" class="btn btn-royal-primary text-nowrap ms-auto" data-bs-dismiss="modal">
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Add / Edit / Upload Portfolio Content Modal -->
+    <div
+      class="modal fade"
+      id="portfolioEditorModal"
+      tabindex="-1"
+      aria-labelledby="editorModalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content project-modal-content">
+          <div class="modal-header project-modal-header">
+            <div>
+              <p id="editorModalKicker" class="project-meta mb-1"></p>
+              <h2 class="modal-title project-modal-title" id="editorModalTitle"></h2>
+            </div>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close editor"
+            ></button>
+          </div>
+          <form id="portfolioEditorForm" novalidate>
+            <div class="modal-body project-modal-body" id="editorModalBody"></div>
+            <div class="modal-footer project-modal-footer justify-content-between">
+              <div id="editorFormError" class="text-danger small fw-medium"></div>
+              <div class="d-flex align-items-center gap-2 ms-auto">
+                <button type="button" class="btn btn-navy-outline text-nowrap" data-bs-dismiss="modal">
+                  Cancel
+                </button>
+                <button type="submit" id="editorSubmitBtn" class="btn btn-royal-primary text-nowrap">
+                  Save Changes
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/js/main.js"></script>
+  </body>
+</html>

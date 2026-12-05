@@ -1,0 +1,6 @@
+{
+  "name": "leena-portfolio",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist"
+}
