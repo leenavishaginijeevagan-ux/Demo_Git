@@ -3,7 +3,7 @@
  * All image paths point directly to the verified local assets in /assets/aistudio/.
  */
 /** Resolve public asset URLs correctly on both localhost and GitHub Pages. */
-const assetPath = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\\/+/, '')}`;
+const assetPath = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
 
 export const DEFAULT_PORTFOLIO_DATA = {
   profile: {
