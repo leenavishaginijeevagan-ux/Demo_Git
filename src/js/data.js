@@ -2,13 +2,16 @@
  * Genuine portfolio dataset for Leena Vishagini.
  * All image paths point directly to the verified local assets in /assets/aistudio/.
  */
+/** Resolve public asset URLs correctly on both localhost and GitHub Pages. */
+const assetPath = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\\/+/, '')}`;
+
 export const DEFAULT_PORTFOLIO_DATA = {
   profile: {
     name: 'Leena Vishagini J',
     headline: 'Building practical AI, data analytics, and software solutions with clarity and purpose.',
     intro:
       'B.Tech Artificial Intelligence and Data Science student at Agni College of Technology, Chennai. Focused on developing dependable software, accessible interfaces, and data-driven workflows through real projects, internships, and continuous technical learning.',
-    photo: '/assets/aistudio/image_59550f5d.png',
+    photo: assetPath('/assets/aistudio/image_59550f5d.png'),
     degree: 'B.Tech AI & Data Science',
     institution: 'Agni College of Technology',
     location: 'Chennai, Tamil Nadu',
@@ -96,7 +99,7 @@ export const DEFAULT_PORTFOLIO_DATA = {
       organization: 'Confederation of Indian Industry (CII) · NCVET · HP Centre for AI · INDIAai',
       date: '13 September 2026',
       credentialInfo: 'Duration: 1934 hrs · Certificate No: 23CII-FJ26-61816',
-      fileData: '/assets/aistudio/image_df3d4ad7.png',
+      fileData: assetPath('/assets/aistudio/image_df3d4ad7.png'),
       fileType: 'image/png',
       fileName: 'cii_applied_ml_ai.png',
     },
@@ -106,7 +109,7 @@ export const DEFAULT_PORTFOLIO_DATA = {
       organization: 'Tata iQ · Forage',
       date: '26 November 2026',
       credentialInfo: 'Exploratory data analysis, delinquency prediction with AI, and collections strategy storytelling',
-      fileData: '/assets/aistudio/image_1057a68c.png',
+      fileData: assetPath('/assets/aistudio/image_1057a68c.png'),
       fileType: 'image/png',
       fileName: 'tata_genai_data_analytics.png',
     },
@@ -116,7 +119,7 @@ export const DEFAULT_PORTFOLIO_DATA = {
       organization: 'Mastercard · Forage',
       date: '28 November 2026',
       credentialInfo: 'Designed a phishing email simulation and interpreted phishing simulation results',
-      fileData: '/assets/aistudio/image_41252c5f.png',
+      fileData: assetPath('/assets/aistudio/image_41252c5f.png'),
       fileType: 'image/png',
       fileName: 'mastercard_cybersecurity_forage.png',
     },
@@ -126,7 +129,7 @@ export const DEFAULT_PORTFOLIO_DATA = {
       organization: 'Outskill',
       date: '2026',
       credentialInfo: 'Certificate of Completion in Generative AI workflows',
-      fileData: '/assets/aistudio/image_b1653c7e.png',
+      fileData: assetPath('/assets/aistudio/image_b1653c7e.png'),
       fileType: 'image/png',
       fileName: 'outskill_generative_ai.png',
     },
@@ -136,7 +139,7 @@ export const DEFAULT_PORTFOLIO_DATA = {
       organization: 'Wadhwani Foundation',
       date: '06 April 2026',
       credentialInfo: '42 hours coursework training in ideation, business modeling, and financial planning',
-      fileData: '/assets/aistudio/image_d4bea1fc.png',
+      fileData: assetPath('/assets/aistudio/image_d4bea1fc.png'),
       fileType: 'image/png',
       fileName: 'wadhwani_ignite_india.png',
     },
@@ -146,7 +149,7 @@ export const DEFAULT_PORTFOLIO_DATA = {
       organization: 'SkillPod, Chennai',
       date: '30 July 2026',
       credentialInfo: 'Certificate No: SKP/BOOTCAMP/2026-27/127',
-      fileData: '/assets/aistudio/image_0f8b0339.png',
+      fileData: assetPath('/assets/aistudio/image_0f8b0339.png'),
       fileType: 'image/png',
       fileName: 'skillpod_cyber_security.png',
     },
@@ -156,7 +159,7 @@ export const DEFAULT_PORTFOLIO_DATA = {
       organization: 'Takeoff Media · Dept. of AI & DS, Agni College of Technology',
       date: '01 July 2026',
       credentialInfo: '100 self-learning video lessons covering A to Z of AI Prompting (June 1 – July 1, 2026)',
-      fileData: '/assets/aistudio/image_969e23c2.png',
+      fileData: assetPath('/assets/aistudio/image_969e23c2.png'),
       fileType: 'image/png',
       fileName: 'takeoff_ai_literacy.png',
     },
@@ -166,7 +169,7 @@ export const DEFAULT_PORTFOLIO_DATA = {
       organization: 'Vishnorex Technologies Pvt. Ltd.',
       date: '13 January 2026',
       credentialInfo: 'Duration: 12.12.2025 to 13.01.2026 · Certificate No: SDP25120303',
-      fileData: '/assets/aistudio/image_bc8239c7.png',
+      fileData: assetPath('/assets/aistudio/image_bc8239c7.png'),
       fileType: 'image/png',
       fileName: 'vishnorex_java_internship.png',
     },
@@ -181,7 +184,7 @@ export const DEFAULT_PORTFOLIO_DATA = {
       date: '12–14 August 2026',
       description:
         'Pitched "Multilingual voice guiding kiosk" live at Bharat Mandapam, New Delhi after being selected among the Top 500 startups out of over 7,000 applications (Certificate ID: PKI-2026-E6BFF792).',
-      fileData: '/assets/aistudio/image_eac4e1c1.png',
+      fileData: assetPath('/assets/aistudio/image_eac4e1c1.png'),
       fileType: 'image/png',
       fileName: 'pitch_karo_india_top_500.png',
     },
@@ -193,7 +196,7 @@ export const DEFAULT_PORTFOLIO_DATA = {
       date: '10 January 2026',
       description:
         'Selected among the Top 15 teams in the AGNI VENTURA 2026 Pitch Your Idea Contest representing Team QUADRAMIND.',
-      fileData: '/assets/aistudio/image_a9d7e225.png',
+      fileData: assetPath('/assets/aistudio/image_a9d7e225.png'),
       fileType: 'image/png',
       fileName: 'agni_ventura_2026_top15.png',
     },
@@ -205,7 +208,7 @@ export const DEFAULT_PORTFOLIO_DATA = {
       date: '14 August 2026',
       description:
         'Awarded Bronze Innovator recognition for participation with Team Phoenix Protocol in the Phase 1 Online Evaluation Round (Certificate No: ZeAI/0826/0571).',
-      fileData: '/assets/aistudio/image_311f63a9.png',
+      fileData: assetPath('/assets/aistudio/image_311f63a9.png'),
       fileType: 'image/png',
       fileName: 'zeai_soft_bronze_innovator.png',
     },
@@ -217,7 +220,7 @@ export const DEFAULT_PORTFOLIO_DATA = {
       date: 'June 1 – July 5, 2026',
       description:
         'Participated in the SheBuilds Chennai x CCCL Hack Online Submission Round, demonstrating technical problem-solving and collaborative ideation.',
-      fileData: '/assets/aistudio/image_b5494b4c.png',
+      fileData: assetPath('/assets/aistudio/image_b5494b4c.png'),
       fileType: 'image/png',
       fileName: 'shebuilds_chennai_cccl_hack.png',
     },
@@ -287,7 +290,7 @@ export const DEFAULT_PORTFOLIO_DATA = {
       type: 'Internship Offer',
       outcomes:
         'Developing websites/apps using AI-assisted workflows and Firebase Studio, designing visual assets with Canva, collaborating via Google Workspace, and supporting e-commerce seller portal operations.',
-      fileData: '/assets/aistudio/image_55877d8d.png',
+      fileData: assetPath('/assets/aistudio/image_55877d8d.png'),
       fileType: 'image/png',
       fileName: 'yuga_yatra_offer_letter.png',
     },
@@ -299,7 +302,7 @@ export const DEFAULT_PORTFOLIO_DATA = {
       type: 'Campus Leadership Program',
       outcomes:
         'Representing Internshala on campus to connect fellow college students with internship and online training opportunities while building communication and outreach skills.',
-      fileData: '/assets/aistudio/image_a80f8bdc.png',
+      fileData: assetPath('/assets/aistudio/image_a80f8bdc.png'),
       fileType: 'image/png',
       fileName: 'internshala_isp_letter.png',
     },
@@ -311,7 +314,7 @@ export const DEFAULT_PORTFOLIO_DATA = {
       type: 'Job Simulation',
       outcomes:
         'Completed practical cybersecurity tasks covering phishing email simulation design and interpreting simulation results to assess human-factor security risks.',
-      fileData: '/assets/aistudio/image_41252c5f.png',
+      fileData: assetPath('/assets/aistudio/image_41252c5f.png'),
       fileType: 'image/png',
       fileName: 'mastercard_forage_cert.png',
     },
@@ -323,7 +326,7 @@ export const DEFAULT_PORTFOLIO_DATA = {
       type: 'Job Simulation',
       outcomes:
         'Practiced exploratory data analysis and risk profiling, delinquency prediction with AI, business reporting, and data storytelling for an AI-driven collections strategy.',
-      fileData: '/assets/aistudio/image_1057a68c.png',
+      fileData: assetPath('/assets/aistudio/image_1057a68c.png'),
       fileType: 'image/png',
       fileName: 'tata_iq_forage_cert.png',
     },
@@ -335,7 +338,7 @@ export const DEFAULT_PORTFOLIO_DATA = {
       type: 'Internship Completion',
       outcomes:
         'Worked on the "Smart Crop Yield Predictor system" project—contributing to project development, task execution, structured documentation, and team collaboration.',
-      fileData: '/assets/aistudio/image_ae8d76e9.png',
+      fileData: assetPath('/assets/aistudio/image_ae8d76e9.png'),
       fileType: 'image/png',
       fileName: 'tvk_technologies_completion.png',
     },
@@ -347,7 +350,7 @@ export const DEFAULT_PORTFOLIO_DATA = {
       type: 'Virtual Internship',
       outcomes:
         'Completed 100 structured video lessons covering foundational to advanced AI prompting workflows in collaboration with the Department of AI & Data Science.',
-      fileData: '/assets/aistudio/image_969e23c2.png',
+      fileData: assetPath('/assets/aistudio/image_969e23c2.png'),
       fileType: 'image/png',
       fileName: 'takeoff_media_ai_literacy.png',
     },
@@ -359,7 +362,7 @@ export const DEFAULT_PORTFOLIO_DATA = {
       type: 'Internship Completion',
       outcomes:
         'Strengthened core and advanced Java programming concepts, object-oriented design habits, and structured problem solving (Certificate No: SDP25120303).',
-      fileData: '/assets/aistudio/image_bc8239c7.png',
+      fileData: assetPath('/assets/aistudio/image_bc8239c7.png'),
       fileType: 'image/png',
       fileName: 'vishnorex_java_cert.png',
     },
