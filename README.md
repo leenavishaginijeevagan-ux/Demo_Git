@@ -9,12 +9,12 @@ Personal portfolio website for Leena Vishagini, featuring her AI and data scienc
 1. Add this line to the Windows hosts file (`C:\Windows\System32\drivers\etc\hosts`), editing the file as Administrator:
 
    ```text
-   127.0.0.1 leena-portfolio.local
+   https://github.com/leenavishaginijeevagan-ux/Demo_Git.git
    ```
 
 2. Install dependencies with `npm install`.
 3. Start the development server with `npm run dev`.
-4. Open [http://127.0.0.1/].
+4. Open [https://github.com/leenavishaginijeevagan-ux/Demo_Git.git].
 
 Vite listens on `127.0.0.1:80` and only allows the configured local hostname. Port 80 must be available. If Windows or another service does not allow or already uses port 80, stop that service or use a local reverse proxy; a nonstandard Vite port would require including `:<port>` in the URL. The `.local` suffix can conflict with mDNS on some networks; if name resolution is unreliable, use a reserved testing suffix such as `.test` and update both the hosts entry and Vite's `allowedHosts`.
 
